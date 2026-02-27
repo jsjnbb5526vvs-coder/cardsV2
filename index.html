@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>مشتري العُمانية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="startScreen">
+    <h1>مشتري العُمانية</h1>
+    <button onclick="Game.start()">ابدأ المباراة</button>
+</div>
+
+<div id="gameArea" class="hidden">
+
+    <div id="table">
+
+        <div id="player3" class="player top"></div>
+        <div id="player2" class="player right"></div>
+        <div id="player4" class="player left"></div>
+        <div id="player1" class="player bottom"></div>
+
+        <div id="centerTable"></div>
+
+    </div>
+
+    <!-- لوحة المزايدة -->
+    <div id="biddingPanel" class="hidden">
+        <button onclick="Game.placeBid(0)">طاف</button>
+        <button onclick="Game.placeBid(6)">6</button>
+        <button onclick="Game.placeBid(7)">7</button>
+        <button onclick="Game.placeBid(8)">8</button>
+    </div>
+
+    <!-- لوحة اختيار الحكم -->
+    <div id="trumpPanel" class="hidden">
+        <button onclick="Game.setTrump('♥')">♥</button>
+        <button onclick="Game.setTrump('♠')">♠</button>
+        <button onclick="Game.setTrump('♦')">♦</button>
+        <button onclick="Game.setTrump('♣')">♣</button>
+    </div>
+
+    <div id="statusBar">
+    <div id="bidInfo"></div>
+    <div id="trumpInfo"></div>
+    <div id="trickInfo"></div>
+</div>
+
+</div>
+
+<script src="js/deck.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+
+</body>
+</html>
